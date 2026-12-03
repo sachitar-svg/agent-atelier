@@ -1,0 +1,15 @@
+[project]
+name = "agent-atelier"
+version = "0.1.0"
+description = "CrewAI Researcher-Writer-Reviewer workflow with local Ollama and Streamlit"
+requires-python = ">=3.10,<3.14"
+dependencies = [
+    "crewai>=0.100",
+    "streamlit>=1.35",
+    "python-dotenv>=1.0",
+    "ddgs>=9.0",
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]

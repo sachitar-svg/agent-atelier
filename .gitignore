@@ -1,0 +1,51 @@
+# ---- Secrets / environment (NEVER commit) ----
+.env
+.env.*
+!.env.example
+_env
+_env*
+.envassignment*
+
+# ---- Virtual environments ----
+.venv/
+venv/
+env/
+ENV/
+*venv/
+pyvenv.cfg
+
+# ---- Python cache / build ----
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+build/
+dist/
+.Python
+
+# ---- Test / tooling caches ----
+.pytest_cache/
+.coverage
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+
+# ---- CrewAI / app runtime files ----
+.crewai/
+crewai_storage/
+db/
+*.log
+
+# ---- Streamlit (keep config.toml, ignore secrets) ----
+.streamlit/secrets.toml
+
+# ---- Editor / OS ----
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# ---- Local backups ----
+_old_backup/
+*.bak
